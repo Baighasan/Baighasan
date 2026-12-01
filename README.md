@@ -21,7 +21,7 @@ My name is Hasan, and I'm currently studying Management Engineering at the Unive
 <img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /> -->
 
 
-- 💻 I recently wrapped up an internship at Tenstorrent, where I built out CI infrastructure to support self hosted runners across all TT repos!
+- 💻 I'm currently interning at Carta as an SRE, where I'm building out and scaling their production infrastructure!
 - 🔨 I'm currently building Glassbox, a from-the-ground-up inference stack where I slowly breaking each abstraction layer to learn more about how the server, engine, and runtime layers work
 - 👯 I’m looking for summer internships in AI infrastructure and inference roles
 - 📫 You can reach me through [email](h5baig@uwaterloo.ca) or [LinkedIn](https://www.linkedin.com/in/hasan-baig-mgte/). I'm always open to chat!
